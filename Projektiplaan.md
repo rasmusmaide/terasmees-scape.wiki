@@ -24,4 +24,4 @@ Rasmus juhib ja jaotab ülesandeid, tegeleme kõik võimalikult palju semestri e
 
 Kokku annab see normiks olevast 76 punktist 91p. Seega jääb aega mõned asjad hiljem teha, kui kõike ei jõua plaanitud etapiks.
 
-[Milestones](https://github.com/rasmusmaide/terasmees-scape/milestones)
+[Milestones](https://github.com/rasmusmaide/terasmees-scape/milestones?direction=asc&sort=due_date&state=open)
