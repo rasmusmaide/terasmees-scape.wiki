@@ -3,7 +3,6 @@
 
 Backend: Spring Boot, PostgreSQL  
 Frontend: JavaScript, HTML, CSS (bootstrap)  
-Disain: Adobe Photoshop CC
 
 ## Meeskonna ja rolli kirjeldus
 
