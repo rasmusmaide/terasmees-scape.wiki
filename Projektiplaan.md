@@ -23,3 +23,5 @@ Rasmus juhib ja jaotab ülesandeid, tegeleme kõik võimalikult palju semestri e
 6. etapp: päringute arvu ja mahu piiramine, automaattestid, jõudlustestid (18p)
 
 Kokku annab see normiks olevast 76 punktist 91p. Seega jääb aega mõned asjad hiljem teha, kui kõike ei jõua plaanitud etapiks.
+
+[Milestones](https://github.com/rasmusmaide/terasmees-scape/milestones)
