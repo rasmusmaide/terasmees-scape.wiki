@@ -15,11 +15,11 @@ Rasmus juhib ja jaotab ülesandeid, tegeleme kõik võimalikult palju semestri e
 
 ## Plaan etappide kaupa
 
-1. etapp: repo üles seadmine, prototüüp, projektiplaan, rakenduse testkeskkonda üles seadmine (14p)
-2. etapp: Andmete salvestamine andmebaasi, Andmebaasi andmete esitamine, Agregeeritud andmete esitamine, Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele, Leheosade hilisem laadimine, Automaatteavitus, mitmekeelne kasutajaliides, Otsingumootoritele optimeerimine, Autoriseerimine, Autentimine (ID-kaart või Smart ID) (29,4p)
-3. etapp: Leheosade hilisem laadimine, interaktiivne ehk rakendusesisene abiinfo, Külastajate statistika kogumine, Andmete surumine (13,2p)
-4. etapp: Veebilehel sisu esitamine kaardil, pangalingid, faililaadimisvorm (7p)
-5. etapp: tagavaraaeg
+1. etapp: repo üles seadmine, prototüüp, projektiplaan (9p)
+2. etapp: Rakenduse testkeskkonda üles seadmine, Andmete salvestamine andmebaasi, Andmebaasi andmete esitamine, Agregeeritud andmete esitamine, Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele, Leheosade hilisem laadimine, Automaatteavitus, mitmekeelne kasutajaliides, Otsingumootoritele optimeerimine, Autoriseerimine (26p)
+3. etapp: interaktiivne ehk rakendusesisene abiinfo, Külastajate statistika kogumine, Andmete surumine, Autentimine (ID-kaart või Smart ID) (19,2p)
+4. etapp: Veebilehel sisu esitamine kaardil, pangalingid, faililaadimisvorm, AJAX (viited ja kasutamine), Autentimine (Facebook), Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) (15p)
+5. etapp: SSL kasutamine (4,8p)
 6. etapp: päringute arvu ja mahu piiramine, automaattestid, jõudlustestid (18p)
 
-Kokku annab see normiks olevast 76 punktist 81,6p. Seega jääb aega mõned asjad hiljem teha, kui kõike ei jõua plaanitud etapiks.
+Kokku annab see normiks olevast 76 punktist 91p. Seega jääb aega mõned asjad hiljem teha, kui kõike ei jõua plaanitud etapiks.
