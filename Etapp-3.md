@@ -1,4 +1,4 @@
-Siia tulevad meie teise etapi edusammud.
+Siia tulevad meie kolmanda etapi edusammud.
 
 | Võte        | Punkte
 | ------------- |:------------- |
