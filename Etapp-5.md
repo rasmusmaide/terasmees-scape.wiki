@@ -6,6 +6,7 @@ Siia tulevad meie viienda etapi edusammud.
 | Autentimine (Google Account)    | 2.4p |
 | Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) | 0.6p |
 | Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) | 2.4p |
+| Otsingumootoritele optimeerimine | 2.4p |
 
 
 ## Autentimine
@@ -16,3 +17,6 @@ Klikkides avalehel foorumitesse viivale lehele, tuleb sisse logida, mille järel
 
 ## Autoriseerimine
 Foorumite leht pole kättesaadav enne sisse logimist.
+
+## Otsingumootoritele optimeerimine
+Nüüd on lisandunud ka meta-tagid.
