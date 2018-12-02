@@ -6,7 +6,7 @@ Testisime oma lehekülge keskkonnas loadimpact.com. Iga testi puhul oli virtuaal
 
 ![](https://i.gyazo.com/f6cf12413779e9f04caa7e9733cfdc4d.png)
 
-Keskmiselt saadeti umbes 100 küsimist sekundis ning keskmiseks ooteajaks osutus 30 ms (kõrgeim 69 ms).
+Keskmiselt saadeti umbes 100 küsimist sekundis ning keskmiseks ooteajaks osutus 30 ms (kõrgeim 69 ms). Kummaline on see, et kui kasutajaid juurde tuli, läks keskmine ooteaeg isegi väiksemaks.
 
 ![](https://i.gyazo.com/53c0532dd40d26925f6845a81b752c85.png)
 
@@ -22,7 +22,7 @@ Selle testi puhul saadeti keskmiselt umbes 150 küsimist sekundis ning keskmine 
 
 ![](https://i.gyazo.com/ca6b9e8942de0d6919c766a805d5218e.png)
 
-Keskmiselt saadeti 100 küsimist sekundist ning keskmine ooteaeg oli 30 ms (kõrgeim 58 ms).
+Keskmiselt saadeti 100 küsimist sekundist ning keskmine ooteaeg oli 30 ms (kõrgeim 58 ms). 
 
 ![](https://i.gyazo.com/84e2739a3dda4babfc584b7996d39898.png)
 
