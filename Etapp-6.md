@@ -35,6 +35,34 @@ Meie lehe response time on keskmiselt 30 ms, mis on suhteliselt sama, mis Facebo
 Tundub, et see, kui palju kasutajaid meie lehel parasjagu on (vähemalt teatud piirini), ei mõjuta meie ooteaega väga. Üldiselt võib öelda, et meie lehel on madal ooteaeg.
 
 
+### Veebirakenduse optimeerimine
+
+Kasutasime enda rakenduse hindamiseks Google PageSpeed'i ning WebsiteOptimzation'i keskkondi. 
+
+## Optimiseerimise eelsed näitajad
+
+![](https://i.gyazo.com/29a8c05887e89a6dfbb6e99147835c6e.png)
+
+![](https://i.gyazo.com/0444ee2da75c58a6c176b6838bb089a1.png)
+
+## Mida tuleks parandada
+
+![](https://i.gyazo.com/75a5f6d9aa8f298f3f8ac9cdd8fb9563.png)
+
+1. Eemaldada CSS'ist kõik, mida me ei kasuta
+2. Eemaldada render-blocking ressurssid
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
