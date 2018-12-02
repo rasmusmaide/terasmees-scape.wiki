@@ -86,7 +86,7 @@ Kasutasime www.minifier.org lehekülge, et enda style.css võimalikult väiksest
 
 Tabelit vaadates võime järeldada, et meie rakendus läks märkimisväärselt kiiremaks igal alal.
 
-NB! Google PageSpeed näitab ikka opportunities'e alt "Defer unused CSS" kuid see tuleb sellest, et Youtube'i iframe'il on endal CSS, kus on midagi kasutamatta. 
+NB! Google PageSpeed näitab ikka opportunities'e alt "Defer unused CSS" kuid see tuleb sellest, et Youtube'i iframe'il on endal CSS, kus on midagi kasutamata. 
 
 
 
