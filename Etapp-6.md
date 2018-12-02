@@ -45,6 +45,8 @@ Kasutasime enda rakenduse hindamiseks Google PageSpeed'i ning WebsiteOptimzation
 
 ![](https://i.gyazo.com/0444ee2da75c58a6c176b6838bb089a1.png)
 
+![](https://i.gyazo.com/37140a90d1dd826d242df3612f22cb02.png)
+
 ## Mida tuleks parandada
 
 ![](https://i.gyazo.com/75a5f6d9aa8f298f3f8ac9cdd8fb9563.png)
