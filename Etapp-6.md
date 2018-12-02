@@ -82,6 +82,8 @@ Kasutasime www.minifier.org lehekülge, et enda style.css võimalikult väiksest
 | First CPU Idle  | 7.1s  | 6.7s  |
 | Estimated Input Latency  | 220ms  | 120ms  |
 
+## Kokkuvõte
+
 Tabelit vaadates võime järeldada, et meie rakendus läks märkimisväärselt kiiremaks igal alal.
 
 NB! Google PageSpeed näitab ikka opportunities'e alt "Defer unused CSS" kuid see tuleb sellest, et Youtube'i iframe'il on endal CSS, kus on midagi kasutamatta. 
