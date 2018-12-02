@@ -32,7 +32,7 @@ Meie lehe response time on keskmiselt 30 ms, mis on suhteliselt sama, mis Facebo
 
 ![](https://i.gyazo.com/99f48be8554d7a8ef593cd4a3f95660f.png)
 
-Tundub, et see palju kasutajaid meie lehel parasjagu on (vähemalt teatud piirini), ei mõjuta meie ooteaega väga, nii et üldiselt võib öelda, et meie lehel on madal ooteaeg.
+Tundub, et see, kui palju kasutajaid meie lehel parasjagu on (vähemalt teatud piirini), ei mõjuta meie ooteaega väga, nii et üldiselt võib öelda, et meie lehel on madal ooteaeg.
 
 
 
