@@ -54,6 +54,18 @@ Kasutasime enda rakenduse hindamiseks Google PageSpeed'i ning WebsiteOptimzation
 1. Eemaldada CSS'ist kõik, mida me ei kasuta
 2. Eemaldada render-blocking ressurssid
 
+## Mis me tegime
+
+### Eemaldada render-blocking ressurssid
+
+Panime Youtube video defer peale, eemaldades meie teise probleemi
+
+### Eemaldada CSS'ist kõik, mida me ei kasuta
+
+Eemaldasime kasutamata CSS lõigud / scripti lõigud
+Kasutasime www.minifier.org lehekülge, et enda style.css võimalikult väiksest teha
+
+
 
 
 
