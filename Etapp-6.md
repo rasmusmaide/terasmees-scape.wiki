@@ -75,13 +75,16 @@ Kasutasime www.minifier.org lehekülge, et enda style.css võimalikult väiksest
 
 | Lab Data | Enne  | Pärast |
 | ------------- | ------------- | ------------- |
-| First contentful paint  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  |
+| First Contentful Paint  | 2.3s  | 2.1s  |
+| Speed Index  | 5.5s  | 4.2s  |
+| Time to Interactive  | 7.1s  | 6.8s  |
+| First Meaningful Paint  | 2.3s  | 2.1s  |
+| First CPU Idle  | 7.1s  | 6.7s  |
+| Estimated Input Latency  | 220ms  | 120ms  |
 
+Tabelit vaadates võime järeldada, et meie rakendus läks märkimisväärselt kiiremaks igal alal.
+
+NB! Google PageSpeed näitab ikka opportunities'e alt "Defer unused CSS" kuid see tuleb sellest, et Youtube'i iframe'il on endal CSS, kus on midagi kasutamatta. 
 
 
 
