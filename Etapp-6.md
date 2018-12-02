@@ -71,7 +71,7 @@ Kasutasime www.minifier.org lehekülge, et enda style.css võimalikult väiksest
 
 ![](https://i.gyazo.com/5a917814877469510e4da86cceace677.png)
 
-![](https://gyazo.com/a37b53e48147062707ea384febdbedbd)
+![](https://i.gyazo.com/a37b53e48147062707ea384febdbedbd.png)
 
 | Lab Data | Enne  | Pärast |
 | ------------- | ------------- | ------------- |
