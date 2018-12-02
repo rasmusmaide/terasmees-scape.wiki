@@ -2,6 +2,7 @@
 | ------------- |:------------- |
 | Jõudlustestid    | 6p |
 | Päringute arvu ja mahu piiramine (optimiseerimine) | 6p |
+| Automaattestid | ?p |
 
 
 
@@ -95,15 +96,10 @@ Tabelit vaadates võime järeldada, et meie rakendus läks märkimisväärselt k
 
 NB! Google PageSpeed näitab ikka opportunities'e alt "Defer unused CSS" kuid see tuleb sellest, et Youtube'i iframe'il on endal CSS, kus on midagi kasutamata. 
 
+#Automaattestid
+
+[test](https://github.com/rasmusmaide/terasmees-scape/blob/master/src/test/java/com/example/demo/DemoApplicationTests.java)
 
 
-
-
-
-
-
-
-
-
-
+Testib, kas rakendus läheb tööle
 
