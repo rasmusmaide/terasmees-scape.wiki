@@ -26,7 +26,13 @@ Keskmiselt saadeti 100 küsimist sekundist ning keskmine ooteaeg oli 30 ms (kõr
 
 ![](https://i.gyazo.com/84e2739a3dda4babfc584b7996d39898.png)
 
+## Kokkuvõte
 
+Meie lehe response time on keskmiselt 30 ms, mis on suhteliselt sama, mis Facebookil:
+
+![](https://i.gyazo.com/99f48be8554d7a8ef593cd4a3f95660f.png)
+
+Tundub, et see palju kasutajaid meie lehel parasjagu on (vähemalt teatud piirini), ei mõjuta meie ooteaega väga, nii et üldiselt võib öelda, et meie lehel on madal ooteaeg.
 
 
 
