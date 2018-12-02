@@ -66,7 +66,21 @@ Eemaldasime kasutamata CSS lõigud / scripti lõigud
 
 Kasutasime www.minifier.org lehekülge, et enda style.css võimalikult väiksest teha
 
+## Olukord peale optimeerimist
 
+
+![](https://i.gyazo.com/5a917814877469510e4da86cceace677.png)
+
+![](https://gyazo.com/a37b53e48147062707ea384febdbedbd)
+
+| Lab Data | Enne  | Pärast |
+| ------------- | ------------- | ------------- |
+| First contentful paint  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  | Content Cell  |
 
 
 
