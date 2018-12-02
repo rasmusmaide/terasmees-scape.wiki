@@ -1,3 +1,10 @@
+| Võte        | Punkte
+| ------------- |:------------- |
+| Jõudlustestid    | 6p |
+| Päringute arvu ja mahu piiramine (optimiseerimine) | 6p |
+
+
+
 # Jõudlustestid
 
 Testisime oma lehekülge keskkonnas loadimpact.com. Iga testi puhul oli virtuaalseid kasutajaid 50 ning regiooniks oli Frankfurt. Testide ajalised pikkused olid 3 minutit.
