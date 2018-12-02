@@ -1,11 +1,34 @@
 # Jõudlustestid
 
-Testisime oma lehekülge keskkonnas loadimpact.com
+Testisime oma lehekülge keskkonnas loadimpact.com. Iga testi puhul oli virtuaalseid kasutajaid 50 ning regiooniks oli Frankfurt. Testide ajalised pikkused olid 3 minutit.
 
 ## Test 1 - Stress test
 
 ![](https://i.gyazo.com/f6cf12413779e9f04caa7e9733cfdc4d.png)
 
-Test kestis 3 minutit ning virtuaalsed kasutajad olid Frankfurtist. Keskmiselt saadeti umbes 100 küsimist sekundis ning keskmiseks ooteajaks osutus 30 ms (kõrgeim 69 ms).
+Keskmiselt saadeti umbes 100 küsimist sekundis ning keskmiseks ooteajaks osutus 30 ms (kõrgeim 69 ms).
 
 ![](https://i.gyazo.com/53c0532dd40d26925f6845a81b752c85.png)
+
+## Test 2 - Soak test
+
+![](https://i.gyazo.com/6cc7b732c1b66c12a628f09d03badf28.png)
+
+Selle testi puhul saadeti keskmiselt umbes 150 küsimist sekundis ning keskmine ooteaeg oli 35 ms (kõrgeim 82 ms).
+
+![](https://i.gyazo.com/2b01fea6e700611bdcd800bbec6c5db8.png)
+
+## Test 3 - Spike test
+
+![](https://i.gyazo.com/ca6b9e8942de0d6919c766a805d5218e.png)
+
+Keskmiselt saadeti 100 küsimist sekundist ning keskmine ooteaeg oli 30 ms (kõrgeim 58 ms).
+
+![](https://i.gyazo.com/84e2739a3dda4babfc584b7996d39898.png)
+
+
+
+
+
+
+
