@@ -35,7 +35,7 @@ Meie lehe response time on keskmiselt 30 ms, mis on suhteliselt sama, mis Facebo
 Tundub, et see, kui palju kasutajaid meie lehel parasjagu on (vähemalt teatud piirini), ei mõjuta meie ooteaega väga. Üldiselt võib öelda, et meie lehel on madal ooteaeg.
 
 
-### Veebirakenduse optimeerimine
+# Veebirakenduse optimeerimine
 
 Kasutasime enda rakenduse hindamiseks Google PageSpeed'i ning WebsiteOptimzation'i keskkondi. 
 
@@ -63,6 +63,7 @@ Panime Youtube video defer peale, eemaldades meie teise probleemi
 ### Eemaldada CSS'ist kõik, mida me ei kasuta
 
 Eemaldasime kasutamata CSS lõigud / scripti lõigud
+
 Kasutasime www.minifier.org lehekülge, et enda style.css võimalikult väiksest teha
 
 
