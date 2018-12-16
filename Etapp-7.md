@@ -11,3 +11,4 @@ Veebirakendus annab statistilise ülevaate enim kasutatud brauseri, OS-i ja kül
 
 ## Andmete salvestamine andmebaasi ja agregeeritud andmete esitamine
 
+[https://github.com/rasmusmaide/terasmees-scape/blob/master/src/main/java/com/example/demo/repositories/BrowserRepo.java](https://github.com/rasmusmaide/terasmees-scape/blob/master/src/main/java/com/example/demo/repositories/BrowserRepo.java)
